@@ -22,7 +22,7 @@
   - 发布到[Surge](https://surge.sh/help/getting-started-with-surge)
   - 安装surge: npm install --global surge
   - 生成网站: yarn build
-  - 部署到Surge: surge docs/.vuepress/dist
+  - 部署到Surge: surge docs/.vuepress/dist skygreen2001.surge.sh
 
 ### 部署到`Netlify`
   - [学习手册: 在Netlify](https://skygreen2001.netlify.app)
